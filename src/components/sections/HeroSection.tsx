@@ -22,7 +22,7 @@ export default function HeroSection() {
   return (
     <section className="relative min-h-screen flex items-center overflow-hidden pt-[120px] pb-[60px]">
 
-      {/* ── Фоновое видео ──────────────────────────────────────────────────── */}
+      {/* Фоновое видео */}
       <video
         autoPlay
         muted
@@ -34,7 +34,7 @@ export default function HeroSection() {
         <source src="/hero.mp4" type="video/mp4" />
       </video>
 
-      {/* ── Оверлей ────────────────────────────────────────────────────────── */}
+      {/* Оверлей */}
       <div
         aria-hidden="true"
         className="absolute inset-0 z-[1]"
@@ -43,27 +43,9 @@ export default function HeroSection() {
         }}
       />
 
-      {/* ── Контент ────────────────────────────────────────────────────────── */}
-      <div className="relative z-[2] w-full max-w-[1240px] mx-auto px-5">
+      {/* Контент */}
+      <div className="relative z-[2] w-full max-w-[1300px] mx-auto">
         <div className="max-w-[800px]">
-
-          {/* Рейтинг-бейдж */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5 }}
-            className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-xl rounded-full px-5 py-2 mb-8 border border-white/20"
-          >
-            <div className="flex gap-0.5">
-              {[1, 2, 3, 4, 5].map(i => (
-                <Star key={i} size={14} className="fill-[#FFD700] text-[#FFD700]" />
-              ))}
-            </div>
-            <span className="text-white text-sm font-bold">
-              5.0 · {contacts.reviewCount} отзывов на Яндекс Картах
-            </span>
-          </motion.div>
-
           {/* H1 */}
           <motion.h1
             initial={{ opacity: 0, y: 30 }}
@@ -81,7 +63,7 @@ export default function HeroSection() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="text-[clamp(16px,2vw,20px)] text-white/90 mb-10 leading-[1.6] max-w-[600px]"
+            className="text-[clamp(16px,2vw,20px)] text-white/90 mb-6 leading-[1.3] max-w-[600px]"
           >
             Используем эко-химию, даём 100% гарантию результата.
             Убираем квартиры, дома и офисы круглосуточно.
@@ -100,7 +82,6 @@ export default function HeroSection() {
               className="
                 px-8 py-[18px] rounded-2xl bg-[#A70000] text-white font-bold text-base
                 border-none cursor-pointer
-                shadow-[0_10px_25px_rgba(220,38,38,0.35)]
                 hover:-translate-y-0.5 active:translate-y-0
                 transition-transform duration-200
               "
@@ -116,7 +97,7 @@ export default function HeroSection() {
               aria-label="Написать в WhatsApp"
               className="
                 flex items-center gap-2 px-8 py-[18px] rounded-2xl
-                bg-white/10 border-2 border-white/30 text-white font-bold text-base
+                border-2 border-white/30 text-white font-bold text-base
                 no-underline backdrop-blur-lg
                 hover:bg-white/20 active:bg-white/15
                 transition-colors duration-200
@@ -128,7 +109,7 @@ export default function HeroSection() {
           </motion.div>
 
           {/* Бейджи преимуществ */}
-          <motion.div
+          {/* <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.8, delay: 0.5 }}
@@ -145,7 +126,7 @@ export default function HeroSection() {
                 <span className="text-white text-[13px] font-semibold leading-snug">{text}</span>
               </div>
             ))}
-          </motion.div>
+          </motion.div> */}
 
         </div>
       </div>

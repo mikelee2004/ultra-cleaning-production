@@ -6,17 +6,17 @@ export const metadata: Metadata = {
   description:
     'Клининговая компания в Краснодаре. Уборка после праздника, уборка после ремонта, химчистка мебели, мытьё окон, озонирование. Работаем 24/7, эко-химия, гарантия результата. Звоните: +7 (918) 991-36-32',
   alternates: {
-    canonical: 'https://www.cleankrd23.ru/',
-    languages: { ru: 'https://www.cleankrd23.ru/', 'x-default': 'https://www.cleankrd23.ru/' },
+    canonical: 'https://cleankrd23.ru/',
+    languages: { ru: 'https://cleankrd23.ru/', 'x-default': 'https://cleankrd23.ru/' },
   },
-  openGraph: { url: 'https://www.cleankrd23.ru/' },
+  openGraph: { url: 'https://cleankrd23.ru/' },
 };
 
 // BreadcrumbList для главной
 const breadcrumbSchema = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
-  itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Главная', item: 'https://www.cleankrd23.ru/' }],
+  itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Главная', item: 'https://cleankrd23.ru/' }],
 };
 
 export default function HomeRoute() {

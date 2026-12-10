@@ -15,14 +15,14 @@ const segments = [
 
 export default function SegmentSection() {
   return (
-    <section className="bg-[#F9FAFB] py-20">
-      <div className="max-w-[1240px] mx-auto px-5">
+    <section className="bg-[#F9FAFB] py-11">
+      <div className="max-w-[1340px] mx-auto">
 
-        <FadeIn className="text-center mb-14">
+        <FadeIn className="text-center mb-9">
           <h2 className="text-[clamp(32px,5vw,48px)] font-black text-[#1C2B3A] mb-4 tracking-[-0.02em]">
             Выберите свою <span className="text-[#A70000]">ситуацию</span>
           </h2>
-          <p className="text-[clamp(16px,2vw,18px)] text-[#64748B] max-w-[600px] mx-auto leading-[1.6]">
+          <p className="text-[clamp(16px,2vw,18px)] text-[#64748B] max-w-[600px] mx-auto leading-[1.3]">
             Расскажите нам о задаче — подберём оптимальное решение и рассчитаем точную стоимость
           </p>
         </FadeIn>
@@ -53,7 +53,7 @@ export default function SegmentSection() {
                     )}
                   </div>
                   <h3 className={cn('text-[22px] font-extrabold mb-3', seg.special ? 'text-white' : 'text-[#1C2B3A]')}>{seg.title}</h3>
-                  <p className={cn('text-[15px] leading-[1.6] mb-6 grow', seg.special ? 'text-white/70' : 'text-[#64748B]')}>{seg.desc}</p>
+                  <p className={cn('text-[15px] leading-[1.3] mb-6 grow', seg.special ? 'text-white/70' : 'text-[#64748B]')}>{seg.desc}</p>
                   <div className="flex items-center justify-between mt-auto">
                     <span className={cn('text-lg font-extrabold', seg.special ? 'text-white' : 'text-[#A70000]')}>{seg.price}</span>
                     <ArrowRight size={20} className={cn(seg.special ? 'text-[#A70000]' : 'text-[#1C2B3A]')} />

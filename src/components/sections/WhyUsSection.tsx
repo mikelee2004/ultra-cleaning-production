@@ -15,18 +15,18 @@ const features: { icon: LucideIcon; title: string; desc: string }[] = [
 
 export default function WhyUsSection() {
   return (
-    <section id="why-us" className="bg-white py-[100px]">
-      <div className="max-w-[1240px] mx-auto px-5">
+    <section id="why-us" className="bg-white py-11">
+      <div className="max-w-[1300px] mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
 
           <FadeIn direction="left">
-            <span className="inline-block bg-[#FEE2E2] text-[#A70000] rounded-full px-[18px] py-1.5 text-sm font-extrabold uppercase tracking-[0.05em] mb-4">
+            <span className="inline-block text-[#A70000] rounded-full border px-[18px] py-2 text-sm font-medium uppercase tracking-[0.05em] mb-4">
               Почему мы
             </span>
             <h2 className="text-[clamp(32px,5vw,48px)] font-black text-[#1C2B3A] mb-6 leading-[1.1] tracking-[-0.02em]">
               Ваш комфорт —<br /><span className="text-[#A70000]">наша главная цель</span>
             </h2>
-            <p className="text-lg text-[#64748B] leading-[1.6] mb-10">
+            <p className="text-lg text-[#64748B] leading-[1.3] mb-10">
               «Ультра Клининг» — это не просто уборка, это профессиональный подход к созданию уюта в вашем доме или офисе. Мы берём на себя все хлопоты, чтобы вы могли наслаждаться свободным временем.
             </p>
             <div className="grid grid-cols-3 gap-8">
@@ -53,7 +53,7 @@ export default function WhyUsSection() {
                   <div className="p-8 rounded-3xl bg-[#F8FAFC] border border-[#F1F5F9] hover:bg-white hover:border-[#A70000] hover:shadow-[0_10px_30px_rgba(0,0,0,0.05)] transition-all duration-300">
                     <Icon size={32} className="text-[#A70000] mb-5" />
                     <h4 className="text-lg font-extrabold text-[#1C2B3A] mb-3">{f.title}</h4>
-                    <p className="text-sm text-[#64748B] leading-[1.6]">{f.desc}</p>
+                    <p className="text-sm text-[#64748B] leading-[1.3]">{f.desc}</p>
                   </div>
                 </FadeIn>
               );

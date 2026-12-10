@@ -136,23 +136,22 @@ export default function CalculatorSection() {
   const windowPrice = cleaningType === 'renovation' ? 600 : 400;
 
   return (
-    <section id="calc" className="bg-white py-20">
-      <div className="max-w-[1100px] mx-auto px-5">
-
+    <section id="calc" className="bg-white py-11">
+      <div className="max-w-[1300px] mx-auto px-5">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="text-center mb-14"
+          className="text-center mb-9"
         >
-          <span className="inline-flex items-center gap-2 bg-[#FEE2E2] text-[#A70000] rounded-full px-[18px] py-1.5 text-sm font-extrabold uppercase tracking-[0.05em] mb-4">
+          <span className="inline-flex items-center gap-2 text-[#A70000] rounded-full px-[18px] border border-[#A70000] py-2 text-sm font-medium uppercase tracking-[0.05em] mb-1">
             <Calculator size={16} /> Калькулятор
           </span>
-          <h2 className="text-[clamp(32px,5vw,48px)] font-black text-[#1C2B3A] mb-4 tracking-[-0.02em]">
+          <h2 className="text-[clamp(32px,5vw,48px)] font-black text-[#1C2B3A] tracking-[-0.02em]">
             Узнайте цену за <span className="text-[#A70000]">30 секунд</span>
           </h2>
-          <p className="text-[clamp(16px,2vw,18px)] text-[#64748B] max-w-[500px] mx-auto leading-[1.6]">
+          <p className="text-[clamp(16px,2vw,18px)] text-[#64748B] max-w-[500px] mx-auto leading-[1.3]">
             Настройте параметры — стоимость обновится мгновенно
           </p>
         </motion.div>
@@ -173,7 +172,7 @@ export default function CalculatorSection() {
                     className={cn(
                       'py-3.5 rounded-xl border-2 font-bold cursor-pointer transition-colors duration-150',
                       objectType === id
-                        ? 'border-[#A70000] bg-[#FEE2E2] text-[#A70000]'
+                        ? 'border-[#A70000] text-[#A70000]'
                         : 'border-[#F1F5F9] bg-[#F8FAFC] text-[#64748B] hover:border-[#A70000]/40',
                     )}
                   >
@@ -185,11 +184,11 @@ export default function CalculatorSection() {
 
             {/* Area */}
             <div>
-              <div className="flex justify-between mb-4">
+              <div className="flex justify-between mb-2">
                 <label className="text-sm font-bold text-[#1C2B3A] uppercase tracking-[0.05em]">Площадь</label>
                 <span className="text-lg font-extrabold text-[#A70000]">{area} м²</span>
               </div>
-              <input type="range" min="10" max="500" value={area} onChange={e => setArea(Number(e.target.value))} className="w-full h-1.5 rounded cursor-pointer" />
+              <input type="range" min="10" max="500" value={area} onChange={e => setArea(Number(e.target.value))} className="w-full h-4 rounded cursor-pointer" />
             </div>
 
             {/* Cleaning type */}
@@ -258,10 +257,10 @@ export default function CalculatorSection() {
 
           {/* ── Result card ──────────────────────────────────────────────────── */}
           <div className="lg:sticky lg:top-[100px] h-fit">
-            <div className="bg-[#1C2B3A] rounded-[32px] p-10 text-white shadow-[0_20px_50px_rgba(28,43,58,0.2)]">
-              <h4 className="text-sm font-bold text-white/60 uppercase tracking-[0.1em] mb-8">Итоговая стоимость</h4>
+            <div className="bg-[#1C2B3A] rounded-[24px] p-8 text-white shadow-[0_20px_50px_rgba(28,43,58,0.2)]">
+              <h4 className="text-sm font-bold text-white/60 uppercase tracking-[0.1em] mb-3">Примерная стоимость</h4>
 
-              <div className="mb-10">
+              <div className="mb-6">
                 <div className="text-[clamp(36px,4vw,56px)] font-black text-white leading-none">
                   ~{price.toLocaleString('ru-RU')} ₽
                 </div>
@@ -302,7 +301,7 @@ export default function CalculatorSection() {
                   <button
                     type="submit"
                     disabled={loading}
-                    className="mt-3 py-[18px] rounded-2xl bg-[#A70000] text-white font-extrabold text-base border-none cursor-pointer shadow-[0_8px_20px_rgba(220,38,38,0.3)] hover:-translate-y-0.5 active:translate-y-0 transition-transform disabled:opacity-70 disabled:cursor-not-allowed"
+                    className="mt-3 py-[18px] rounded-2xl bg-[#A70000] text-white font-extrabold text-base border-none cursor-pointer hover:-translate-y-0.5 active:translate-y-0 transition-transform disabled:opacity-70 disabled:cursor-not-allowed"
                   >
                     {loading ? 'Отправка...' : 'Забронировать уборку'}
                   </button>

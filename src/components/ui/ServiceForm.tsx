@@ -45,7 +45,7 @@ export default function ServiceForm({
           <Check size={36} strokeWidth={3} />
         </div>
         <h3 className="text-[26px] font-black mb-3">Заявка принята!</h3>
-        <p className="text-white/70 leading-[1.6]">Мы свяжемся с вами в ближайшее время для уточнения деталей.</p>
+        <p className="text-white/70 leading-[1.3]">Мы свяжемся с вами в ближайшее время для уточнения деталей.</p>
       </div>
     );
   }

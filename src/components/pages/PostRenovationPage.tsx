@@ -70,7 +70,7 @@ export default function PostRenovationPage() {
         <div aria-hidden="true" className="absolute inset-0 z-[1]"
           style={{ background: 'linear-gradient(135deg, rgba(28,43,58,0.92) 0%, rgba(167,0,0,0.25) 100%)' }} />
 
-        <div className="relative z-[2] max-w-[1240px] mx-auto px-5 w-full">
+        <div className="relative z-[2] max-w-[1300px] mx-auto w-full">
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
             <Breadcrumbs variant="light" items={[{ name: 'Главная', href: '/' }, { name: 'Уборка после ремонта' }]} />
             <div className="flex items-center gap-3 mb-6">
@@ -82,7 +82,7 @@ export default function PostRenovationPage() {
             <h1 className="text-[clamp(32px,6vw,60px)] font-black text-white mb-6 max-w-[800px] leading-[1.1] tracking-[-0.02em]">
               Уборка после ремонта в Краснодаре — приедем и уберём всё
             </h1>
-            <p className="text-[clamp(16px,2vw,20px)] text-white/90 max-w-[600px] leading-[1.6] mb-10">
+            <p className="text-[clamp(16px,2vw,20px)] text-white/90 max-w-[600px] leading-[1.3] mb-10">
               Строительная пыль, следы краски, цемент на плитке — справимся с любыми загрязнениями. Промышленное оборудование и специальная химия.
             </p>
             <div className="flex flex-wrap gap-4 mb-12">
@@ -99,7 +99,7 @@ export default function PostRenovationPage() {
         </div>
       </section>
 
-      <div className="max-w-[1240px] mx-auto px-5">
+      <div className="max-w-[1300px] mx-auto">
 
         {/* Описание + цены */}
         <section className="py-[100px]">

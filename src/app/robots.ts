@@ -19,7 +19,7 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ['/privacy'],
       },
     ],
-    sitemap: 'https://www.cleankrd23.ru/sitemap.xml',
-    host: 'https://www.cleankrd23.ru',
+    sitemap: 'https://cleankrd23.ru/sitemap.xml',
+    host: 'https://cleankrd23.ru',
   };
 }

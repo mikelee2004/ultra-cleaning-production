@@ -74,8 +74,8 @@ export default function NewsSection() {
   }, []);
 
   return (
-    <section className="bg-[#F9FAFB] py-20">
-      <div className="max-w-[1240px] mx-auto px-5">
+    <section className="bg-[#F9FAFB] py-11">
+      <div className="max-w-[1300px] mx-auto">
 
         <div className="text-center mb-12">
           <span className="inline-block bg-[#FEE2E2] text-[#A70000] rounded-full px-[18px] py-1.5 text-sm font-semibold mb-4">

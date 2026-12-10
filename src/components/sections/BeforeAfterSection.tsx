@@ -160,7 +160,7 @@ function BeforeAfterCard({ item }: { item: typeof cases[0] }) {
       <div className="p-6">
         <span className="text-xs font-extrabold text-[#A70000] uppercase tracking-[0.05em] block mb-3">{item.tag}</span>
         <h3 className="text-xl font-extrabold text-[#1C2B3A] mb-3">{item.title}</h3>
-        <p className="text-sm text-[#64748B] leading-[1.6] mb-5">{item.desc}</p>
+        <p className="text-sm text-[#64748B] leading-[1.3] mb-5">{item.desc}</p>
         <div className="flex items-center gap-2 bg-[#F8FAFC] px-4 py-3 rounded-xl">
           <CheckCircle2 size={18} className="text-[#A70000] shrink-0" />
           <span className="text-sm font-semibold text-[#1C2B3A]">{item.result}</span>
@@ -172,8 +172,8 @@ function BeforeAfterCard({ item }: { item: typeof cases[0] }) {
 
 export default function BeforeAfterSection() {
   return (
-    <section className="bg-[#F9FAFB] py-20">
-      <div className="max-w-[1240px] mx-auto px-5">
+    <section className="bg-[#F9FAFB] py-11">
+      <div className="max-w-[1300px] mx-auto">
         <div className="flex flex-wrap items-end justify-between gap-6 mb-12">
           <FadeIn direction="left">
             <span className="text-[#A70000] font-extrabold text-sm uppercase tracking-[0.1em] block mb-3">Результаты</span>
@@ -182,7 +182,7 @@ export default function BeforeAfterSection() {
             </h2>
           </FadeIn>
           <FadeIn direction="right">
-            <p className="text-[17px] text-[#64748B] max-w-[450px] leading-[1.6]">
+            <p className="text-[16px] text-[#64748B] max-w-[450px] font-regular leading-[1.3]">
               Посмотрите реальные примеры наших работ. Перемещайте ползунок, чтобы увидеть разницу.
             </p>
           </FadeIn>

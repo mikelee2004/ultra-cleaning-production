@@ -33,7 +33,7 @@ export default function ServicePage({ slug }: { slug: string }) {
           style={{ background: 'linear-gradient(135deg, rgba(28,43,58,0.9) 0%, rgba(220,38,38,0.2) 100%)' }}
         />
 
-        <div className="relative z-[2] max-w-[1240px] mx-auto px-5 w-full">
+        <div className="relative z-[2] max-w-[1300px] mx-auto w-full">
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
             <Breadcrumbs variant="light" items={[{ name: 'Главная', href: '/' }, { name: data.title }]} />
 
@@ -53,7 +53,7 @@ export default function ServicePage({ slug }: { slug: string }) {
               {data.h1}
             </h1>
 
-            <p className="text-[clamp(16px,2vw,20px)] text-white/90 max-w-[600px] leading-[1.6] mb-10">
+            <p className="text-[clamp(16px,2vw,20px)] text-white/90 max-w-[600px] leading-[1.3] mb-10">
               {data.subtitle}
             </p>
 
@@ -77,7 +77,7 @@ export default function ServicePage({ slug }: { slug: string }) {
         </div>
       </section>
 
-      <div className="max-w-[1240px] mx-auto px-5">
+      <div className="max-w-[1300px] mx-auto">
 
         {/* ── Описание + цены + что входит ──────────────────────────────── */}
         <section className="py-[100px]">

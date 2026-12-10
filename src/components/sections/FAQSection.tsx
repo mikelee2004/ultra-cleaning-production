@@ -29,18 +29,18 @@ export default function FAQSection() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <section className="bg-[#F9FAFB] py-[100px]">
+    <section className="bg-[#F9FAFB] py-11">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
       <div className="max-w-[900px] mx-auto px-5">
         <FadeIn className="text-center mb-14">
-          <span className="inline-flex items-center gap-2 bg-[#FEE2E2] text-[#A70000] rounded-full px-[18px] py-1.5 text-sm font-extrabold uppercase tracking-[0.05em] mb-4">
+          <span className="inline-flex items-center gap-2 text-[#A70000] rounded-full border px-[18px] py-2 text-sm font-medium uppercase tracking-[0.05em]">
             <HelpCircle size={16} /> Помощь
           </span>
           <h2 className="text-[clamp(32px,5vw,48px)] font-black text-[#1C2B3A] mb-4 tracking-[-0.02em]">
             Частые <span className="text-[#A70000]">вопросы</span>
           </h2>
-          <p className="text-[clamp(16px,2vw,18px)] text-[#64748B] max-w-[500px] mx-auto leading-[1.6]">
+          <p className="text-[clamp(16px,2vw,18px)] text-[#64748B] max-w-[500px] mx-auto leading-[1.3]">
             Ответы на самые популярные вопросы о нашей работе и сервисе
           </p>
         </FadeIn>

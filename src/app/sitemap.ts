@@ -1,6 +1,6 @@
 import type { MetadataRoute } from 'next';
 
-const BASE = 'https://www.cleankrd23.ru';
+const BASE = 'https://cleankrd23.ru';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date().toISOString().split('T')[0]; // YYYY-MM-DD

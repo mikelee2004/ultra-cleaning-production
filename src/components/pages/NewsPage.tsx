@@ -227,7 +227,7 @@ function PostCard({ post, index }: { post: TelegramPost; index: number }) {
 export default function NewsPage({ posts }: { posts: TelegramPost[] }) {
   return (
     <div className="min-h-screen bg-[#F9FAFB] pt-[120px] pb-20">
-      <div className="max-w-[1240px] mx-auto px-5">
+      <div className="max-w-[1300px] mx-auto">
 
         {/* Header */}
         <motion.div

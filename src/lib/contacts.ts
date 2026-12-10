@@ -13,7 +13,7 @@ export const contacts = {
   email: 'commerce@uclea.ru',
   address: 'г. Краснодар, ул. Северная, 320',
   companyName: 'Ультра Клининг',
-  siteUrl: 'https://www.cleankrd23.ru',
+  siteUrl: 'https://cleankrd23.ru',
   ratingValue: '5.0',
   reviewCount: 93,
 } as const;

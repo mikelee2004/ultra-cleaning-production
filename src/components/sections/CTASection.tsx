@@ -29,7 +29,7 @@ export default function CTASection() {
   };
 
   return (
-    <section id="contacts-form" className="relative bg-[#1C2B3A] py-[100px] overflow-hidden">
+    <section id="contacts-form" className="relative bg-[#1C2B3A] py-14 overflow-hidden">
       <div aria-hidden="true" className="absolute -top-[100px] -right-[100px] w-[400px] h-[400px] rounded-full bg-[#DC2626]/10 blur-[80px] pointer-events-none" />
       <div aria-hidden="true" className="absolute -bottom-[100px] -left-[100px] w-[300px] h-[300px] rounded-full bg-[#DC2626]/5 blur-[60px] pointer-events-none" />
 
@@ -40,21 +40,21 @@ export default function CTASection() {
             <h2 className="text-[clamp(32px,5vw,56px)] font-black text-white mb-5 leading-[1.1] tracking-[-0.02em]">
               Закажите уборку<br /><span className="text-[#A70000]">прямо сейчас</span>
             </h2>
-            <p className="text-xl text-white/70 mb-10 leading-[1.6]">
+            <p className="text-xl text-white/70 mb-10 leading-[1.3]">
               Оставьте заявку — перезвоним в течение 5 минут для консультации и расчёта точной стоимости.
             </p>
             <div className="flex flex-wrap gap-4">
-              <a href={`tel:${contacts.phone}`} className="flex items-center justify-center gap-3 w-[260px] bg-[#A70000] rounded-2xl px-6 py-4 no-underline text-white font-bold text-base shadow-[0_8px_20px_rgba(220,38,38,0.3)] hover:-translate-y-0.5 transition-transform duration-200">
+              <a href={`tel:${contacts.phone}`} className="flex items-center justify-center gap-3 w-[260px] bg-[#A70000] rounded-2xl px-6 py-4 no-underline text-white font-bold text-base hover:-translate-y-0.5 transition-transform duration-200">
                 <Phone size={20} fill="currentColor" />{contacts.phoneFormatted}
               </a>
-              <a href={contacts.whatsapp} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-3 w-[260px] bg-[#25D366] rounded-2xl px-6 py-4 no-underline text-white font-bold text-base shadow-[0_8px_20px_rgba(37,211,102,0.2)] hover:-translate-y-0.5 transition-transform duration-200">
+              <a href={contacts.whatsapp} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-3 w-[260px] bg-[#25D366] rounded-2xl px-6 py-4 no-underline text-white font-bold text-base hover:-translate-y-0.5 transition-transform duration-200">
                 <MessageCircle size={20} fill="currentColor" />Написать в WhatsApp
               </a>
             </div>
           </FadeIn>
 
           <FadeIn direction="right">
-            <div className="bg-white rounded-[32px] p-6 sm:p-12 shadow-[0_30px_60px_rgba(0,0,0,0.2)]">
+            <div className="bg-white rounded-[24px] p-5 sm:p-12 shadow-[0_30px_60px_rgba(0,0,0,0.2)]">
               {!submitted ? (
                 <form onSubmit={handleSubmit} className="flex flex-col gap-4">
                   <h3 className="text-2xl font-extrabold text-[#1C2B3A] mb-2">Быстрая заявка</h3>
@@ -68,7 +68,7 @@ export default function CTASection() {
                       className={cn('w-full px-6 py-[18px] rounded-2xl bg-[#F8FAFC] text-[#1C2B3A] text-base font-medium border-2 outline-none transition-colors', phone.error ? 'border-[#A70000]' : 'border-[#F1F5F9] focus:border-[#A70000]/40')} />
                     {phone.error && <span className="text-xs text-[#A70000] pl-1">{phone.error}</span>}
                   </div>
-                  <button type="submit" disabled={loading} className="mt-2 py-[18px] rounded-2xl bg-[#A70000] text-white font-extrabold text-lg border-none cursor-pointer shadow-[0_10px_25px_rgba(220,38,38,0.3)] hover:-translate-y-0.5 active:translate-y-0 transition-transform disabled:opacity-70 disabled:cursor-not-allowed">
+                  <button type="submit" disabled={loading} className="mt-2 py-[18px] rounded-2xl bg-[#A70000] text-white font-extrabold text-lg border-none cursor-pointer hover:-translate-y-0.5 active:translate-y-0 transition-transform disabled:opacity-70 disabled:cursor-not-allowed">
                     {loading ? 'Отправка...' : 'Отправить заявку'}
                   </button>
                   <p className="text-[13px] text-[#94A3B8] text-center mt-3">Отправляя форму, вы соглашаетесь с политикой конфиденциальности</p>
@@ -79,7 +79,7 @@ export default function CTASection() {
                     <Check size={40} strokeWidth={3} />
                   </div>
                   <h3 className="text-3xl font-black text-[#1C2B3A] mb-3">Спасибо!</h3>
-                  <p className="text-lg text-[#64748B] leading-[1.6]">Ваша заявка принята. Менеджер свяжется с вами в ближайшее время.</p>
+                  <p className="text-lg text-[#64748B] leading-[1.3]">Ваша заявка принята. Менеджер свяжется с вами в ближайшее время.</p>
                 </div>
               )}
             </div>

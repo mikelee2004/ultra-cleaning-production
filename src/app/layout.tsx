@@ -47,18 +47,18 @@ export const metadata: Metadata = {
     title: 'Ультра Клининг — Профессиональная уборка в Краснодаре',
     description:
       'Профессиональная клининговая компания в Краснодаре. Работаем 24/7, используем эко-химию, даём гарантию результата.',
-    url: 'https://www.cleankrd23.ru/',
-    images: [{ url: 'https://www.cleankrd23.ru/og-image.png', width: 1200, height: 630, alt: 'Ультра Клининг' }],
+    url: 'https://cleankrd23.ru/',
+    images: [{ url: 'https://cleankrd23.ru/og-image.png', width: 1200, height: 630, alt: 'Ультра Клининг' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Ультра Клининг — Профессиональная уборка в Краснодаре',
     description: 'Профессиональная клининговая компания в Краснодаре. Работаем 24/7, используем эко-химию.',
-    images: ['https://www.cleankrd23.ru/og-image.png'],
+    images: ['https://cleankrd23.ru/og-image.png'],
   },
   alternates: {
-    canonical: 'https://www.cleankrd23.ru/',
-    languages: { ru: 'https://www.cleankrd23.ru/' },
+    canonical: 'https://cleankrd23.ru/',
+    languages: { ru: 'https://cleankrd23.ru/' },
   },
   other: {
     'geo.region': 'RU-KDA',
@@ -73,14 +73,14 @@ export const metadata: Metadata = {
 const localBusinessSchema = {
   '@context': 'https://schema.org',
   '@type': 'CleaningService',
-  '@id': 'https://www.cleankrd23.ru/#business',
+  '@id': 'https://cleankrd23.ru/#business',
   name: 'Ультра Клининг',
   alternateName: 'UltraClining',
   description:
     'Профессиональная клининговая компания в Краснодаре. Генеральная уборка, уборка после ремонта, химчистка мебели, мытьё окон, озонирование. Работаем круглосуточно.',
-  url: 'https://www.cleankrd23.ru',
-  logo: 'https://www.cleankrd23.ru/ultra-cleaning-logo.svg',
-  image: 'https://www.cleankrd23.ru/og-image.png',
+  url: 'https://cleankrd23.ru',
+  logo: 'https://cleankrd23.ru/ultra-cleaning-logo.svg',
+  image: 'https://cleankrd23.ru/og-image.png',
   telephone: contacts.phone,
   email: contacts.email,
   address: {
@@ -116,11 +116,11 @@ const localBusinessSchema = {
 const websiteSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
-  '@id': 'https://www.cleankrd23.ru/#website',
+  '@id': 'https://cleankrd23.ru/#website',
   name: 'Ультра Клининг',
-  url: 'https://www.cleankrd23.ru',
+  url: 'https://cleankrd23.ru',
   inLanguage: 'ru-RU',
-  publisher: { '@id': 'https://www.cleankrd23.ru/#business' },
+  publisher: { '@id': 'https://cleankrd23.ru/#business' },
 };
 
 const reviewsSchema = {
@@ -139,7 +139,7 @@ const reviewsSchema = {
       author: { '@type': 'Person', name: r.author },
       reviewBody: r.text,
       reviewRating: { '@type': 'Rating', ratingValue: String(r.rating), bestRating: '5', worstRating: '1' },
-      itemReviewed: { '@type': 'LocalBusiness', name: 'Ультра Клининг', '@id': 'https://www.cleankrd23.ru/#business' },
+      itemReviewed: { '@type': 'LocalBusiness', name: 'Ультра Клининг', '@id': 'https://cleankrd23.ru/#business' },
     },
   })),
 };
@@ -149,9 +149,9 @@ const videoSchema = {
   '@type': 'VideoObject',
   name: 'Ультра Клининг — клининговая компания в Краснодаре',
   description: 'Презентация клининговой компании Ультра Клининг: уборка после праздника, уборка после ремонта, химчистка мебели и мытьё окон в Краснодаре.',
-  thumbnailUrl: ['https://www.cleankrd23.ru/og-image.png'],
+  thumbnailUrl: ['https://cleankrd23.ru/og-image.png'],
   uploadDate: '2026-05-20',
-  contentUrl: 'https://www.cleankrd23.ru/hero.mp4',
+  contentUrl: 'https://cleankrd23.ru/hero.mp4',
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

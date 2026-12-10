@@ -7,9 +7,9 @@ export const metadata: Metadata = {
   description:
     'Последние новости, советы по уборке и акции от клининговой компании Ультра Клининг в Краснодаре. Подписывайтесь на наш Telegram-канал.',
   keywords: 'новости клининг Краснодар, советы по уборке, акции клининг',
-  alternates: { canonical: 'https://www.cleankrd23.ru/news' },
+  alternates: { canonical: 'https://cleankrd23.ru/news' },
   openGraph: {
-    url: 'https://www.cleankrd23.ru/news',
+    url: 'https://cleankrd23.ru/news',
     type: 'website',
     title: 'Новости Ультра Клининг — советы по уборке и акции',
     description: 'Последние новости, советы по уборке и акции от клининговой компании Ультра Клининг в Краснодаре.',
@@ -23,8 +23,8 @@ const breadcrumbSchema = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
   itemListElement: [
-    { '@type': 'ListItem', position: 1, name: 'Главная', item: 'https://www.cleankrd23.ru/' },
-    { '@type': 'ListItem', position: 2, name: 'Новости', item: 'https://www.cleankrd23.ru/news' },
+    { '@type': 'ListItem', position: 1, name: 'Главная', item: 'https://cleankrd23.ru/' },
+    { '@type': 'ListItem', position: 2, name: 'Новости', item: 'https://cleankrd23.ru/news' },
   ],
 };
 

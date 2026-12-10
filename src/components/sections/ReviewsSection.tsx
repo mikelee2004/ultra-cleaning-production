@@ -33,16 +33,16 @@ export default function ReviewsSection() {
 
   return (
     <section id="reviews" className="bg-white py-20">
-      <div className="max-w-[1240px] mx-auto px-5">
+      <div className="max-w-[1300px] mx-auto">
 
         <FadeIn className="text-center mb-14">
-          <span className="inline-block bg-[#FEE2E2] text-[#A70000] rounded-full px-[18px] py-1.5 text-sm font-extrabold uppercase tracking-[0.05em] mb-4">
+          <span className="inline-block text-[#A70000] rounded-full border px-[18px] py-2 text-sm font-medium uppercase tracking-[0.05em]">
             Отзывы
           </span>
-          <h2 className="text-[clamp(32px,5vw,48px)] font-black text-[#1C2B3A] mb-4 tracking-[-0.02em]">
+          <h2 className="text-[clamp(32px,5vw,48px)] font-black text-[#1C2B3A] tracking-[-0.02em]">
             Нам доверяют <span className="text-[#A70000]">сотни клиентов</span>
           </h2>
-          <p className="text-[clamp(16px,2vw,18px)] text-[#64748B] max-w-[600px] mx-auto leading-[1.6]">
+          <p className="text-[clamp(16px,2vw,18px)] text-[#64748B] max-w-[600px] mx-auto leading-[1.3]">
             Реальные отзывы жителей Краснодара с Яндекс Карт.{' '}
             <span className="whitespace-nowrap">Рейтинг 5.0 ★</span>
           </p>

@@ -68,7 +68,7 @@ export default function OzonationPage() {
         <div aria-hidden="true" className="absolute inset-0 z-[1]"
           style={{ background: 'linear-gradient(135deg, rgba(28,43,58,0.93) 0%, rgba(167,0,0,0.2) 100%)' }} />
 
-        <div className="relative z-[2] max-w-[1240px] mx-auto px-5 w-full">
+        <div className="relative z-[2] max-w-[1300px] mx-auto w-full">
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
             <Breadcrumbs variant="light" items={[{ name: 'Главная', href: '/' }, { name: 'Озонирование помещений' }]} />
             <Link href="/" className="inline-flex items-center gap-2 text-white no-underline font-bold text-sm mb-6 bg-white/10 backdrop-blur-lg px-4 py-2 rounded-full border border-white/20 hover:bg-white/20 transition-colors">
@@ -78,7 +78,7 @@ export default function OzonationPage() {
             <h1 className="text-[clamp(32px,6vw,60px)] font-black text-white mb-6 max-w-[800px] leading-[1.1] tracking-[-0.02em]">
               Озонирование помещений в Краснодаре — устраним любой запах
             </h1>
-            <p className="text-[clamp(16px,2vw,20px)] text-white/90 max-w-[620px] leading-[1.6] mb-10">
+            <p className="text-[clamp(16px,2vw,20px)] text-white/90 max-w-[620px] leading-[1.3] mb-10">
               Промышленный озонатор уничтожает запахи, бактерии и вирусы на молекулярном уровне. Без химии, без маскировки — только чистый воздух.
             </p>
             <div className="flex flex-wrap gap-4 mb-12">
@@ -95,12 +95,12 @@ export default function OzonationPage() {
         </div>
       </section>
 
-      <div className="max-w-[1240px] mx-auto px-5">
+      <div className="max-w-[1300px] mx-auto">
 
         {/* Когда нужно */}
         <section className="pt-[100px] pb-16">
           <FadeIn className="text-center mb-14">
-            <span className="inline-block bg-[#FEE2E2] text-[#A70000] rounded-full px-[18px] py-1.5 text-sm font-extrabold uppercase tracking-[0.05em] mb-4">Когда нужно</span>
+            <span className="inline-block bg-[#FEE2E2] text-[#A70000] rounded-full px-[18px] py-1.5 text-sm font-medium uppercase tracking-[0.05em] mb-4">Когда нужно</span>
             <h2 className="text-[clamp(28px,4vw,42px)] font-black text-[#1C2B3A] tracking-[-0.02em]">
               В каких случаях поможет <span className="text-[#A70000]">озонирование</span>
             </h2>
@@ -111,7 +111,7 @@ export default function OzonationPage() {
                 <div className="bg-[#F8FAFC] rounded-[20px] p-7 border border-[#F1F5F9] hover:border-[#A70000] hover:bg-white hover:shadow-[0_8px_24px_rgba(0,0,0,0.06)] transition-all duration-200">
                   <div className="text-[36px] mb-4">{item.icon}</div>
                   <h3 className="text-lg font-extrabold text-[#1C2B3A] mb-2">{item.title}</h3>
-                  <p className="text-sm text-[#64748B] leading-[1.6]">{item.desc}</p>
+                  <p className="text-sm text-[#64748B] leading-[1.3]">{item.desc}</p>
                 </div>
               </FadeIn>
             ))}
@@ -121,7 +121,7 @@ export default function OzonationPage() {
         {/* Как работает */}
         <section className="py-16">
           <FadeIn className="text-center mb-14">
-            <span className="inline-block bg-[#FEE2E2] text-[#A70000] rounded-full px-[18px] py-1.5 text-sm font-extrabold uppercase tracking-[0.05em] mb-4">Принцип работы</span>
+            <span className="inline-block bg-[#FEE2E2] text-[#A70000] rounded-full px-[18px] py-1.5 text-sm font-medium uppercase tracking-[0.05em] mb-4">Принцип работы</span>
             <h2 className="text-[clamp(28px,4vw,42px)] font-black text-[#1C2B3A] tracking-[-0.02em]">
               Как работает <span className="text-[#A70000]">озонирование</span>
             </h2>

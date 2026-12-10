@@ -5,7 +5,7 @@ import ServicePage from '@/components/pages/ServicePage';
 import PostRenovationPage from '@/components/pages/PostRenovationPage';
 import OzonationPage from '@/components/pages/OzonationPage';
 
-const BASE = 'https://www.cleankrd23.ru';
+const BASE = 'https://cleankrd23.ru';
 
 // Услуги с универсальным шаблоном
 const SERVICE_SLUGS = Object.keys(serviceData).filter(s => s !== 'postrenovationcleaning');

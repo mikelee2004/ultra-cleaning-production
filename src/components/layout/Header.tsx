@@ -87,7 +87,7 @@ export default function Header() {
           : 'bg-white/95 border-black/5',
       )}
     >
-      <div className="max-w-[1240px] mx-auto px-4 md:px-4">
+      <div className="max-w-[1300px] mx-auto px-4 md:px-4">
         <div className="flex items-center justify-between h-16 md:h-[72px]">
 
           {/* Logo */}

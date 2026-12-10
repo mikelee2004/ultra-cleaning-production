@@ -1,4 +1,4 @@
-# https://www.cleankrd23.ru
+# https://cleankrd23.ru
 User-agent: *
 Allow: /
 Disallow: /privacy
@@ -20,5 +20,5 @@ User-agent: Googlebot
 Allow: /
 Disallow: /privacy
 
-Host: https://www.cleankrd23.ru
-Sitemap: https://www.cleankrd23.ru/sitemap.xml
+Host: https://cleankrd23.ru
+Sitemap: https://cleankrd23.ru/sitemap.xml

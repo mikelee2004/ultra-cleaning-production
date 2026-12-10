@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   description:
     'Политика конфиденциальности клининговой компании Ультра Клининг. Порядок обработки и защиты персональных данных пользователей сайта.',
   robots: { index: false, follow: false },
-  alternates: { canonical: 'https://www.cleankrd23.ru/privacy' },
+  alternates: { canonical: 'https://cleankrd23.ru/privacy' },
 };
 
 export default function PrivacyRoute() {

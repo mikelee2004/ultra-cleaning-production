@@ -16,17 +16,17 @@ const services = [
 
 export default function ServicesSection() {
   return (
-    <section id="services" className="bg-white py-20">
-      <div className="max-w-[1240px] mx-auto px-5">
+    <section id="services" className="bg-white py-11">
+      <div className="max-w-[1300px] mx-auto">
 
         <FadeIn className="text-center mb-14">
-          <span className="inline-block bg-[#FEE2E2] text-[#A70000] rounded-full px-[18px] py-1.5 text-sm font-extrabold uppercase tracking-[0.05em] mb-4">
+          <span className="inline-block text-[#A70000] border rounded-full px-[18px] py-2 text-sm font-medium uppercase tracking-[0.05em]">
             Наши услуги
           </span>
-          <h2 className="text-[clamp(32px,5vw,48px)] font-black text-[#1C2B3A] mb-4 tracking-[-0.02em]">
+          <h2 className="text-[clamp(32px,5vw,48px)] font-black text-[#1C2B3A] mb-2 tracking-[-0.02em]">
             Профессиональный <span className="text-[#A70000]">клининг</span>
           </h2>
-          <p className="text-[clamp(16px,2vw,18px)] text-[#64748B] max-w-[600px] mx-auto leading-[1.6]">
+          <p className="text-[clamp(16px,2vw,18px)] text-[#64748B] max-w-[600px] mx-auto leading-[1.2]">
             Обеспечим идеальную чистоту и свежесть в вашем помещении с использованием профессионального оборудования и эко-химии
           </p>
         </FadeIn>
@@ -37,7 +37,7 @@ export default function ServicesSection() {
               <div className="group flex flex-col bg-white rounded-3xl p-8 border border-[#F1F5F9] h-full hover:border-[#A70000] hover:shadow-[0_12px_30px_rgba(0,0,0,0.06)] transition-all duration-300">
                 <div className="text-5xl mb-6">{s.icon}</div>
                 <h3 className="text-2xl font-extrabold text-[#1C2B3A] mb-3">{s.title}</h3>
-                <p className="text-base text-[#64748B] leading-[1.6] mb-6 grow">{s.desc}</p>
+                <p className="text-base text-[#64748B] leading-[1.2] mb-6 grow">{s.desc}</p>
                 <div className="flex flex-wrap gap-3 mb-6">
                   <div className="flex items-center gap-1.5 bg-[#F8FAFC] px-3 py-1.5 rounded-[10px]">
                     <Clock size={16} className="text-[#A70000]" />

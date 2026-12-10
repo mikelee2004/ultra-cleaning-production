@@ -19,7 +19,7 @@ export const serviceData: Record<string, ServiceData> = {
   generalcleaning: {
     metaTitle: 'Генеральная уборка квартир и домов в Краснодаре | Ультра Клининг',
     metaDescription: 'Профессиональная генеральная уборка в Краснодаре от 150 ₽/м². Работаем 24/7, эко-химия, гарантия результата. Звоните: +7 (918) 991-36-32.',
-    canonical: 'https://www.cleankrd23.ru/generalcleaning',
+    canonical: 'https://cleankrd23.ru/generalcleaning',
     title: 'Генеральная уборка',
     h1: 'Генеральная уборка квартир и домов в Краснодаре',
     subtitle: 'Полная уборка каждого сантиметра — от потолков до плинтусов',
@@ -63,7 +63,7 @@ export const serviceData: Record<string, ServiceData> = {
   regularcleaning: {
     metaTitle: 'Поддерживающая уборка квартир в Краснодаре | Ультра Клининг',
     metaDescription: 'Регулярная поддерживающая уборка в Краснодаре от 100 ₽/м². Постоянный клинер, скидка 10% при подписке. Звоните: +7 (918) 991-36-32.',
-    canonical: 'https://www.cleankrd23.ru/regularcleaning',
+    canonical: 'https://cleankrd23.ru/regularcleaning',
     title: 'Поддерживающая уборка',
     h1: 'Поддерживающая уборка квартир в Краснодаре',
     subtitle: 'Регулярная уборка для постоянной чистоты в вашем доме',
@@ -106,7 +106,7 @@ export const serviceData: Record<string, ServiceData> = {
   postrenovationcleaning: {
     metaTitle: 'Уборка после ремонта в Краснодаре | Ультра Клининг',
     metaDescription: 'Профессиональная уборка после ремонта в Краснодаре от 200 ₽/м². Промышленные пылесосы, удаление строительной пыли. Звоните: +7 (918) 991-36-32.',
-    canonical: 'https://www.cleankrd23.ru/postrenovationcleaning',
+    canonical: 'https://cleankrd23.ru/postrenovationcleaning',
     title: 'Уборка после ремонта',
     h1: 'Профессиональная уборка после ремонта в Краснодаре',
     subtitle: 'Удалим строительную пыль и следы ремонта — ваш дом готов к жизни',
@@ -148,7 +148,7 @@ export const serviceData: Record<string, ServiceData> = {
   furniturecleaning: {
     metaTitle: 'Химчистка диванов и матрасов в Краснодаре | Ультра Клининг',
     metaDescription: 'Профессиональная химчистка мебели в Краснодаре. Диван от 2 500 ₽, матрас от 1 500 ₽. Удаляем пятна и запахи. Звоните: +7 (918) 991-36-32.',
-    canonical: 'https://www.cleankrd23.ru/furniturecleaning',
+    canonical: 'https://cleankrd23.ru/furniturecleaning',
     title: 'Химчистка мебели',
     h1: 'Профессиональная химчистка диванов и матрасов в Краснодаре',
     subtitle: 'Удалим пятна, запахи и аллергены — ваша мебель как новая',
@@ -189,7 +189,7 @@ export const serviceData: Record<string, ServiceData> = {
   windowcleaning: {
     metaTitle: 'Мытьё окон в Краснодаре | Ультра Клининг',
     metaDescription: 'Профессиональное мытьё окон в Краснодаре от 400 ₽/створка. Без разводов, работаем на любых этажах. Звоните: +7 (918) 991-36-32.',
-    canonical: 'https://www.cleankrd23.ru/windowcleaning',
+    canonical: 'https://cleankrd23.ru/windowcleaning',
     title: 'Мытьё окон',
     h1: 'Профессиональное мытьё окон в Краснодаре',
     subtitle: 'Чистые окна без разводов — работаем на любых этажах',
@@ -228,7 +228,7 @@ export const serviceData: Record<string, ServiceData> = {
   commercialcleaning: {
     metaTitle: 'Коммерческая уборка офисов в Краснодаре | Ультра Клининг',
     metaDescription: 'Уборка офисов и коммерческих помещений в Краснодаре от 180 ₽/м². Договор, закрывающие документы. Звоните: +7 (918) 991-36-32.',
-    canonical: 'https://www.cleankrd23.ru/commercialcleaning',
+    canonical: 'https://cleankrd23.ru/commercialcleaning',
     title: 'Коммерческая уборка',
     h1: 'Коммерческая уборка офисов и помещений в Краснодаре',
     subtitle: 'Регулярное обслуживание с договором и закрывающими документами',
@@ -269,7 +269,7 @@ export const serviceData: Record<string, ServiceData> = {
   firedamagecleaning: {
     metaTitle: 'Уборка после пожара в Краснодаре | Ультра Клининг',
     metaDescription: 'Уборка после пожара в Краснодаре от 300 ₽/м². Удаляем сажу, копоть, запах гари. Выезд в течение 24 часов. Звоните: +7 (918) 991-36-32.',
-    canonical: 'https://www.cleankrd23.ru/firedamagecleaning',
+    canonical: 'https://cleankrd23.ru/firedamagecleaning',
     title: 'Уборка после пожара',
     h1: 'Уборка после пожара в Краснодаре',
     subtitle: 'Устраним последствия пожара — сажу, запах гари и загрязнения',
@@ -308,7 +308,7 @@ export const serviceData: Record<string, ServiceData> = {
   postholidaycleaning: {
     metaTitle: 'Уборка после праздника в Краснодаре | Ультра Клининг',
     metaDescription: 'Уборка после вечеринки и праздника в Краснодаре от 200 ₽/м². Приедем в течение 60 минут. Эко-химия, гарантия результата. Звоните: +7 (918) 991-36-32.',
-    canonical: 'https://www.cleankrd23.ru/postholidaycleaning',
+    canonical: 'https://cleankrd23.ru/postholidaycleaning',
     title: 'Уборка после праздника',
     h1: 'Уборка после праздника и вечеринки в Краснодаре',
     subtitle: 'Быстро приведём помещение в порядок — конфетти, пятна, посуда и мусор исчезнут',

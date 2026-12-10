@@ -6,29 +6,29 @@ import { Phone, MapPin, Clock, Mail } from 'lucide-react';
 import { contacts } from '@/lib/contacts';
 
 const footerServices = [
-  { label: 'Генеральная уборка',      href: '/generalcleaning' },
-  { label: 'Поддерживающая уборка',   href: '/regularcleaning' },
-  { label: 'Уборка после праздника',  href: '/postholidaycleaning' },
-  { label: 'Уборка после ремонта',    href: '/postrenovationcleaning' },
-  { label: 'Химчистка мебели',        href: '/furniturecleaning' },
-  { label: 'Мытьё окон',              href: '/windowcleaning' },
-  { label: 'Коммерческая уборка',     href: '/commercialcleaning' },
-  { label: 'Уборка после пожара',     href: '/firedamagecleaning' },
-  { label: 'Озонирование помещений',  href: '/ozonation' },
+  { label: 'Генеральная уборка', href: '/generalcleaning' },
+  { label: 'Поддерживающая уборка', href: '/regularcleaning' },
+  { label: 'Уборка после праздника', href: '/postholidaycleaning' },
+  { label: 'Уборка после ремонта', href: '/postrenovationcleaning' },
+  { label: 'Химчистка мебели', href: '/furniturecleaning' },
+  { label: 'Мытьё окон', href: '/windowcleaning' },
+  { label: 'Коммерческая уборка', href: '/commercialcleaning' },
+  { label: 'Уборка после пожара', href: '/firedamagecleaning' },
+  { label: 'Озонирование помещений', href: '/ozonation' },
 ];
 
 const socials = [
-  { href: contacts.whatsapp,  label: 'WhatsApp',  bg: '#25D366', icon: <WhatsAppIcon /> },
-  { href: contacts.vk,        label: 'ВКонтакте', bg: '#0077FF', icon: <VkIcon /> },
-  { href: contacts.telegram,  label: 'Telegram',  bg: '#0088cc', icon: <TelegramIcon /> },
+  { href: contacts.whatsapp, label: 'WhatsApp', bg: '#25D366', icon: <WhatsAppIcon /> },
+  { href: contacts.vk, label: 'ВКонтакте', bg: '#0077FF', icon: <VkIcon /> },
+  { href: contacts.telegram, label: 'Telegram', bg: '#0088cc', icon: <TelegramIcon /> },
 ];
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer id="contacts" className="bg-[#1C2B3A] text-white pt-20 pb-10">
-      <div className="max-w-[1240px] mx-auto px-5">
+    <footer id="contacts" className="bg-white text-black pt-20 pb-10">
+      <div className="max-w-[1300px] mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-10 mb-20">
 
           {/* Brand */}
@@ -41,11 +41,11 @@ export default function Footer() {
                 height={40}
                 className="shrink-0"
               />
-              <span className="font-extrabold text-[22px] text-white leading-none whitespace-nowrap">
+              <span className="font-extrabold text-lg md:text-[22px] text-[#1C2B3A] leading-none whitespace-nowrap">
                 Ультра <span className="text-[#A70000]">Клининг</span>
               </span>
             </Link>
-            <p className="text-[15px] leading-[1.7] text-white/60 mb-8">
+            <p className="text-[15px] leading-[1.7] text-[#1C2B3A]/60 mb-8">
               Профессиональная клининговая компания в Краснодаре. Делаем мир чище, а вашу жизнь — проще. Работаем 24/7.
             </p>
             <div className="flex gap-3">
@@ -56,7 +56,7 @@ export default function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={s.label}
-                  className="w-11 h-11 rounded-xl bg-white/5 flex items-center justify-center text-white no-underline hover:-translate-y-1 transition-all duration-200"
+                  className="w-11 h-11 rounded-xl bg-white/5 flex items-center justify-center text-[#1C2B3A] no-underline hover:-translate-y-1 transition-all duration-200"
                   style={{ '--hover-bg': s.bg } as React.CSSProperties}
                   onMouseEnter={e => { (e.currentTarget as HTMLElement).style.background = s.bg; }}
                   onMouseLeave={e => { (e.currentTarget as HTMLElement).style.background = 'rgba(255,255,255,0.05)'; }}
@@ -69,7 +69,7 @@ export default function Footer() {
 
           {/* О нас */}
           <div>
-            <h4 className="font-extrabold text-base text-white uppercase tracking-widest mb-6">О нас</h4>
+            <h4 className="font-extrabold text-base text-[#1C2B3A] uppercase tracking-widest mb-6">О нас</h4>
             <div className="flex flex-col gap-3">
               <button
                 onClick={() => {
@@ -80,7 +80,7 @@ export default function Footer() {
                     window.location.href = '/#services';
                   }
                 }}
-                className="text-left text-white/50 text-[15px] font-medium hover:text-white transition-colors bg-transparent border-none cursor-pointer p-0"
+                className="text-left text-[#1C2B3A]/50 text-[15px] font-medium hover:text-[#1C2B3A] transition-colors bg-transparent border-none cursor-pointer p-0"
               >
                 Услуги
               </button>
@@ -93,7 +93,7 @@ export default function Footer() {
                     window.location.href = '/#calc';
                   }
                 }}
-                className="text-left text-white/50 text-[15px] font-medium hover:text-white transition-colors bg-transparent border-none cursor-pointer p-0"
+                className="text-left text-[#1C2B3A]/50 text-[15px] font-medium hover:text-[#1C2B3A] transition-colors bg-transparent border-none cursor-pointer p-0"
               >
                 Калькулятор услуг
               </button>
@@ -101,7 +101,7 @@ export default function Footer() {
                 href="https://rabota.cleankrd23.ru"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-white/50 text-[15px] font-medium no-underline hover:text-white transition-colors"
+                className="text-[#1C2B3A]/50 text-[15px] font-medium no-underline hover:text-[#1C2B3A] transition-colors"
               >
                 Вакансии
               </a>
@@ -110,13 +110,13 @@ export default function Footer() {
 
           {/* Services */}
           <div>
-            <h4 className="font-extrabold text-base text-white uppercase tracking-widest mb-6">Услуги</h4>
+            <h4 className="font-extrabold text-base text-[#1C2B3A] uppercase tracking-widest mb-6">Услуги</h4>
             <div className="flex flex-col gap-3">
               {footerServices.map(s => (
                 <Link
                   key={s.href}
                   href={s.href}
-                  className="text-white/50 text-[15px] font-medium no-underline hover:text-white transition-colors"
+                  className="text-[#1C2B3A]/50 text-[15px] font-medium no-underline hover:text-[#1C2B3A] transition-colors"
                 >
                   {s.label}
                 </Link>
@@ -126,27 +126,27 @@ export default function Footer() {
 
           {/* Contacts */}
           <div>
-            <h4 className="font-extrabold text-base text-white uppercase tracking-widest mb-6">Контакты</h4>
+            <h4 className="font-extrabold text-base text-[#1C2B3A] uppercase tracking-widest mb-6">Контакты</h4>
             <div className="flex flex-col gap-5">
               <a
                 href={`tel:${contacts.phone}`}
-                className="flex items-center gap-3 no-underline text-white text-lg font-extrabold hover:text-white/80 transition-colors"
+                className="flex items-center gap-3 no-underline text-[#1C2B3A] text-lg font-extrabold hover:text-[#1C2B3A]/80 transition-colors"
               >
                 <Phone size={20} className="text-[#A70000] shrink-0" fill="currentColor" />
                 {contacts.phoneFormatted}
               </a>
               <a
                 href="mailto:commerce@uclea.ru"
-                className="flex items-center gap-3 no-underline text-white text-lg font-extrabold hover:text-white/80 transition-colors"
+                className="flex items-center gap-3 no-underline text-[#1C2B3A] text-lg font-extrabold hover:text-[#1C2B3A]/80 transition-colors"
               >
                 <Mail size={20} className="text-[#A70000] shrink-0" />
                 <span>commerce@uclea.ru</span>
               </a>
-              <div className="flex items-start gap-3 text-white/60 text-[15px]">
+              <div className="flex items-start gap-3 text-[#1C2B3A]/60 text-[15px]">
                 <MapPin size={20} className="text-[#A70000] shrink-0 mt-0.5" />
                 <span>{contacts.address}</span>
               </div>
-              <div className="flex items-center gap-3 text-white/60 text-[15px]">
+              <div className="flex items-center gap-3 text-[#1C2B3A]/60 text-[15px]">
                 <Clock size={20} className="text-[#A70000] shrink-0" />
                 <span>Круглосуточно 24/7</span>
               </div>
@@ -155,25 +155,25 @@ export default function Footer() {
         </div>
 
         {/* Bottom bar */}
-        <div className="pt-8 border-t border-white/5 flex flex-wrap justify-between gap-5 text-sm text-white/40">
+        <div className="pt-8 border-t text-[#1C2B3A]/5 flex flex-wrap justify-between gap-5 text-sm text-[#1C2B3A]/40">
           <div className="flex flex-col gap-1">
             <span>© {currentYear} Клининговая компания «Ультра Клининг». Все права защищены.</span>
-            <span className="text-xs text-white/25">ИП Молчанов Никита Олегович · ИНН 236103451956 · ОГРНИП 325237500215030</span>
+            <span className="text-xs text-[#1C2B3A]/25">ИП Молчанов Никита Олегович · ИНН 236103451956 · ОГРНИП 325237500215030</span>
           </div>
           <div className="flex gap-6">
-            <Link href="/offer" className="text-white/40 no-underline hover:text-white transition-colors">
+            <Link href="/offer" className="text-[#1C2B3A]/40 no-underline hover:text-[#1C2B3A] transition-colors">
               Публичная оферта
             </Link>
-            <Link href="/privacy" className="text-white/40 no-underline hover:text-white transition-colors">
+            <Link href="/privacy" className="text-[#1C2B3A]/40 no-underline hover:text-[#1C2B3A] transition-colors">
               Политика конфиденциальности
             </Link>
             <a
               href="https://scaleangel.ru"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-white/40 no-underline hover:text-white transition-colors"
+              className="text-[#1C2B3A]/40 no-underline hover:text-[#1C2B3A] transition-colors"
             >
-              Разработка: ScaleAngel
+              Разработали с любовью: scale.angel
             </a>
           </div>
         </div>

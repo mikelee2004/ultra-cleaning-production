@@ -6,7 +6,7 @@ export const metadata: Metadata = {
     description: 
         "Публичная оферта клининговой компании УльтраКлининг по городу Краснодар",
     robots: {index: false, follow: false},
-    alternates: { canonical: 'https://www.cleankrd23.ru/offer' },
+    alternates: { canonical: 'https://cleankrd23.ru/offer' },
 }
 
 export default function OfferRoute() {

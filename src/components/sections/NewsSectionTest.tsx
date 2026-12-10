@@ -108,13 +108,10 @@ export default function NewsSectionTest() {
   }, []);
 
   return (
-    <section className="bg-[#F9FAFB] py-20">
-      <div className="max-w-[1240px] mx-auto px-5">
+    <section className="bg-[#F9FAFB] py-11">
+      <div className="max-w-[1300px] mx-auto">
 
         <div className="text-center mb-12">
-          <span className="inline-block bg-[#FEE2E2] text-[#A70000] rounded-full px-[18px] py-1.5 text-sm font-semibold mb-4">
-            Новости
-          </span>
           <h2 className="text-[clamp(24px,4vw,36px)] font-extrabold text-[#1C2B3A] leading-snug">
             Последние новости из{' '}
             <span className="text-[#2AABEE]">Telegram</span>
